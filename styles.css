@@ -1,0 +1,6 @@
+body {
+    background-image: url('img/Captura\ de\ pantalla\ 2025-08-03\ 000323.png'); /* Cambia la ruta por la de tu imagen */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
